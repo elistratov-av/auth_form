@@ -1,0 +1,11 @@
+:root {
+  --bg-image: url("../images/bg.jpg"); /* Ссылка на фото из макета */
+  --card-bg: #e4ebf5;
+  --text-main: #1a1a2e;
+  --text-secondary: #6c6c7c;
+  --input-bg: #fff;
+  --primary: #3b82f6; /* Синий из макета */
+  --link: #188ffa;
+  --radius: 32px;
+  --gap: 80px;
+}

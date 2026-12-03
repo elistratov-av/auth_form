@@ -1,0 +1,27 @@
+
+@media (max-width: 900px) {
+  .auth-card {
+    grid-template-columns: 1fr;   /* фото-колонка уходит */
+    min-block-size: unset;
+  }
+
+  .auth-visual {
+    display: none;
+  }
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 24px;
+    border-radius: 0; /* На мобильном часто убирают скругления у карточки */
+  }
+
+  .form-row {
+    grid-template-columns: 1fr; /* Поля друг под другом */
+  }
+
+  .auth-title {
+    font-size: 24px;
+  }
+}

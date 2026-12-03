@@ -1,0 +1,149 @@
+.auth-page {
+  display: grid;
+  place-items: center;
+  padding: 40px; /* воздух вокруг карточки */
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+  min-block-size: 100vh;
+}
+
+.auth-card {
+  display: grid;
+  grid-template-columns: 642fr 638fr; /* точные пропорции макета 642 + 638 */
+  border-radius: 32px;
+  overflow: hidden; /* обрезает картинку по скруглению углов */
+  background: var(--card-bg);
+  inline-size: min(1280px, 100%);
+  min-block-size: 832px;
+}
+
+.auth-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  align-self: center; /* центрируем по вертикали только левый блок */
+  padding: 0 80px;
+}
+
+.auth-visual {
+  background-image: var(--bg-image, url("images/bg.jpg"));
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Заголовок */
+.auth-title {
+  margin: 0 0 12px;
+  color: var(--text-main);
+  font-size: 40px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.auth-subtitle {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 20px;
+}
+
+/* Соцкнопки */
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-btn {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  font-weight: bold;
+  background: var(--input-bg);
+  cursor: pointer;
+}
+
+.auth-divider {
+  margin: 0 auto;
+  padding: 0 12px;
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.auth-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* Поля ввода */
+
+.form-control {
+  display: block;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 14px;
+  background: var(--input-bg);
+}
+
+.form-control__input {
+  width: 100%;
+  border: none;
+  padding: 0;
+  outline: none;
+  color: var(--text-main);
+  font: inherit;
+  font-weight: 500;
+  font-size: 18px;
+  background: var(--input-bg);
+}
+
+.form-control__input:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.form-group_row,
+.auth-submit {
+  grid-column: 1 / -1;
+}
+
+/* Кнопка */
+.auth-submit {
+  margin-top: 12px;
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  color: var(--input-bg);
+  font-weight: 600;
+  background: var(--primary);
+  transition: opacity 0.2s;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  opacity: 0.9;
+}
+
+/* Футер */
+.auth-footer {
+  margin: 0;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.auth-link {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: none;
+}

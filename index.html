@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account</title>
+    <!-- <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" /> -->
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-card">
+      <div class="auth-content">
+        <h1 class="auth-title">
+          <span class="auth-subtitle">Let's get started</span>
+          Create new account
+        </h1>
+
+        <div class="social-buttons">
+          <button
+            type="button"
+            aria-label="Sign up with Facebook"
+            class="social-btn"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24">
+              <use href="svg/facebook.svg#facebook" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            aria-label="Sign up with Google"
+            class="social-btn"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24">
+              <use href="svg/google.svg#google" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            aria-label="Sign up with Apple"
+            class="social-btn"
+          >
+            <svg width="12" height="14" viewBox="0 0 24 24">
+              <use href="svg/apple.svg#apple" />
+            </svg>
+          </button>
+        </div>
+
+        <p class="auth-divider">or</p>
+
+        <form class="auth-form" action="#" method="post">
+          <label class="form-control">
+            First Name
+            <input
+              type="text"
+              value="Harsh"
+              class="form-control__input"
+              name="first-name"
+            />
+          </label>
+          <label class="form-control">
+            Last Name
+            <input
+              type="text"
+              value="Gogri"
+              class="form-control__input"
+              name="last-name"
+            />
+          </label>
+
+          <label class="form-control form-group_row">
+            Email
+            <input
+              type="email"
+              value="gogriharsh1@gmail.com"
+              class="form-control__input"
+              name="email"
+            />
+          </label>
+
+          <label class="form-control form-group_row">
+            Password
+            <input
+              type="password"
+              value="********"
+              class="form-control__input"
+              name="password"
+            />
+          </label>
+
+          <button type="button" class="auth-submit">Create Account</button>
+        </form>
+
+        <p class="auth-footer">
+          Already A Member? <a href="#" class="auth-link">Login</a>
+        </p>
+      </div>
+
+      <div class="auth-visual" aria-hidden="true"></div>
+    </div>
+  </body>
+</html>
